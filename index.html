@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Navbar</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <nav class="restro-nav">
+
+        <!-- Logo -->
+        <div class="restro-name">
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Restaurant</h3>
+        </div>
+
+        <!-- Menu -->
+        <ul class="list" id="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Booking</a></li>
+            <li><a href="#">Team</a></li>
+        </ul>
+
+        <!-- Right Side -->
+        <div class="book-table">
+            <button class="book-btn">Book A Table</button>
+
+            <button class="menu-btn" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </nav>
+
+    <!-- hero-section -->
+
+    <section class="hero-section">
+
+        <div class="bg-image">
+            <div class="hero-1">
+                <div class="hero-content">
+                    <h1>Enjoy Our Delicious Meal</h1>
+
+                    <p>Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita
+                        erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+                </div>
+
+                <div class="hero-butn">
+                    <button>Book A Table</button>
+                </div>
+            </div>
+
+            <div class="hero-2">
+                <div class="hero-image">
+                    <img src="./imags/hero-veg.png" alt="">
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- benifits -->
+
+    <div class="heading">
+        <h2><span>R</span>estaurant Benefit</h2>
+    </div>
+
+    <div class="restro-benefit">
+        <!-- 1st -->
+        <div class="benefit-card">
+            <div class="benefit-icon">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div class="benefit-details">
+                <h3>Master Chefs</h3>
+                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+            </div>
+        </div>
+
+        <!-- 2nd -->
+        <div class="benefit-card">
+
+            <div class="benefit-icon">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+
+            <div class="benefit-details">
+                <h3>Quality Food</h3>
+                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+            </div>
+        </div>
+
+        <!-- 3rd -->
+        <div class="benefit-card">
+
+            <div class="benefit-icon">
+                <i class="fa-solid fa-cart-plus"></i>
+            </div>
+
+            <div class="benefit-details">
+                <h3>Online Order</h3>
+                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+            </div>
+        </div>
+
+        <!-- 4th -->
+        <div class="benefit-card">
+
+            <div class="benefit-icon">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+
+            <div class="benefit-details">
+                <h3>24/7 Service</h3>
+                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- about us -->
+
+    <section class="about">
+        <div class="about-heading">
+            <h2><span>A</span>bout Us</h2>
+        </div>
+
+        <div class="about-main">
+            <div class="sec-1">
+                <div><img src="./imags/about-1.jpg" alt=""></div>
+                <div><img src="./imags/about-2.jpg" alt=""></div>
+                <div><img src="./imags/about-3.jpg" alt=""></div>
+                <div><img src="./imags/about-4.jpg" alt=""></div>
+
+            </div>
+
+            <div class="sec-2">
+                <div>
+                    <h1>Welcome to
+                        <i class="fa-solid fa-utensils"></i>
+                        Restaurant
+                    </h1>
+                </div>
+
+
+
+                <div>
+                    <p>Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos erat
+                        ipsum et lorem et sit, sed stet lorem sit.</p>
+
+                    <p>Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita
+                        erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+
+                </div>
+
+                <div class="about-details">
+                    <div class="about-experince">
+                        <div class="line"></div>
+
+                        <h2>4</h2>
+
+                        <span>
+                            <small>years of</small>
+                            <h3>experience</h3>
+                        </span>
+                    </div>
+
+                    <div class="about-experince">
+                        <div class="line"></div>
+
+                        <h2>18</h2>
+
+                        <span>
+                            <small>popular</small>
+                            <h3>Master Chefs</h3>
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="about-butn">
+                    <button>Book A Table</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- menu section -->
+
+    <section class="menu">
+
+        <div class="menu-heading">
+
+            <div class="food-title">
+                <span class="food-line"></span>
+                <h4>Food Menu</h4>
+                <span class="food-line"></span>
+            </div>
+
+            <h2>Most Popular Items</h2>
+
+        </div>
+
+        <div class="menu-tabs">
+
+            <div class="menu-item active">
+
+                <i class="fa-solid fa-mug-saucer"></i>
+
+                <div class="menu-text">
+                    <small>Popular</small>
+                    <h3>Breakfast</h3>
+                </div>
+
+            </div>
+
+            <div class="menu-item">
+
+                <i class="fa-solid fa-burger"></i>
+
+                <div class="menu-text">
+                    <small>Special</small>
+                    <h3>Lunch</h3>
+
+                </div>
+
+            </div>
+
+            <div class="menu-item">
+
+                <i class="fa-solid fa-utensils"></i>
+
+                <div class="menu-text">
+                    <small>Lovely</small>
+                    <h3>Dinner</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Menu Data -->
+    <section>
+        <div class="menu-data">
+
+            <!-- 1 -->
+            <div class="main-food">
+
+                <img src="./imags/menu-data-1.jpg" alt="Paneer Momose">
+
+                <div class="food-content">
+
+                    <div class="food-head">
+                        <h4>Paneer Momose</h4>
+                        <h3>₹50</h3>
+                    </div>
+
+                    <hr>
+
+                    <p>Lorem ipsum dolor sit amet con</p>
+
+                </div>
+
+            </div>
+
+            <!-- 2 -->
+
+            <div class="main-food">
+
+                <img src="./imags/menu-data-2.jpg" alt="Fried Eggs">
+
+                <div class="food-content">
+
+                    <div class="food-head">
+                        <h4>Fried Eggs</h4>
+                        <h3>₹100</h3>
+                    </div>
+
+                    <hr>
+
+                    <p>Lorem ipsum dolor sit amet con</p>
+
+                </div>
+
+            </div>
+
+            <!-- 3 -->
+            <div class="main-food">
+
+                <img src="./imags/menu-data-3.jpg" alt="Coffee">
+
+                <div class="food-content">
+
+                    <div class="food-head">
+                        <h4>Coffee</h4>
+                        <h3>₹60</h3>
+                    </div>
+
+                    <hr>
+
+                    <p>Lorem ipsum dolor sit amet con</p>
+
+                </div>
+
+            </div>
+
+            <!-- 4 -->
+            <div class="main-food">
+
+                <img src="./imags/menu-data-4.jpg" alt="Fruit Plate">
+
+                <div class="food-content">
+
+                    <div class="food-head">
+                        <h4>Fruit Plate</h4>
+                        <h3>₹100</h3>
+                    </div>
+
+                    <hr>
+
+                    <p>Lorem ipsum dolor sit amet con</p>
+
+                </div>
+
+            </div>
+
+            <!-- 5 -->
+            <div class="main-food">
+
+                <img src="./imags/menu-data-5.jpg" alt="Sandwich">
+
+                <div class="food-content">
+
+                    <div class="food-head">
+                        <h4>Sandwich</h4>
+                        <h3>₹80</h3>
+                    </div>
+
+                    <hr>
+
+                    <p>Lorem ipsum dolor sit amet con</p>
+
+                </div>
+
+            </div>
+
+            <!-- 6 -->
+            <div class="main-food">
+
+                <img src="./imags/menu-data-6.jpg" alt="Milk">
+
+                <div class="food-content">
+
+                    <div class="food-head">
+                        <h4>Milk</h4>
+                        <h3>₹50</h3>
+                    </div>
+
+                    <hr>
+
+                    <p>Lorem ipsum dolor sit amet con</p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Reservation section -->
+
+    <section class="Reservation">
+
+        <div class="booking-img">
+            <img src="./imags/reservation-img.png" alt="">
+        </div>
+
+        <div class="reservation-form">
+
+            <div class="reservation-title">
+                <div class="heading-line">
+                    <h5>Reservation</h5>
+                    <span></span>
+                </div>
+
+                <h2>Book A Table Online</h2>
+            </div>
+
+            <form>
+
+                <div class="input-box">
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                </div>
+
+                <div class="input-box">
+                    <input type="date">
+                    <input type="number" placeholder="Peoples Number">
+                </div>
+
+                <textarea placeholder="Special Request"></textarea>
+
+                <button type="submit">BOOK NOW</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- TEAM SECTION -->
+
+    <section id="Team">
+        <div class="team-title">
+            <div class="team-line"></div>
+            <h5>Team Members</h5>
+            <div class="team-line"></div>
+        </div>
+
+        <h1>Our Master Chefs</h1>
+
+        <div class="team-main">
+
+            <div class="Chefs-details">
+                <div class="chef-img">
+                    <img src="./imags/chef-1.jpg" alt="Chef 1">
+                </div>
+
+                <div class="chef-info">
+                    <h4>Gordon Ramsay</h4>
+                    <small>Chef-Owner</small>
+
+                    <div class="chef-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="Chefs-details">
+                <div class="chef-img">
+                    <img src="./imags/chef-2.jpg" alt="Chef 2">
+                </div>
+
+                <div class="chef-info">
+                    <h4>Jamie Oliver</h4>
+                    <small>Head Chef</small>
+
+                    <div class="chef-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="Chefs-details">
+                <div class="chef-img">
+                    <img src="./imags/chef-3.jpg" alt="Chef 3">
+                </div>
+
+                <div class="chef-info">
+                    <h4>Thomas Keller</h4>
+                    <small>Master Chef</small>
+
+                    <div class="chef-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="Chefs-details">
+                <div class="chef-img">
+                    <img src="./imags/chef-4.jpg" alt="Chef 4">
+                </div>
+
+                <div class="chef-info">
+                    <h4>Wolfgang Puck</h4>
+                    <small>Executive Chef</small>
+
+                    <div class="chef-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="main-footer">
+        <div class="footer-info">
+
+            <!-- 1st   -->
+            <div class=" footer-details">
+                <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Company</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="menu-points">
+                    <a href="">About US</a>
+                    <a href="">Contact Us</a>
+                    <a href="">Reservation</a>
+                    <a href="">Menu</a>
+                    <a href="">Benefites</a>
+                </div>
+            </div>
+
+            <!-- 2nd -->
+            <div class=" footer-details">
+
+                <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Contact</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="personal-info">
+                    
+                   <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Bus Stand Chomu, (Jaipur)
+                   </p>
+
+                   <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 7014529419
+                
+                </p>
+
+                   <p>
+                     <i class="fa-solid fa-envelope"></i>
+                    priyasain502@gmail.com
+                
+                </p>
+
+                <div class="footer-icons">
+                    <a href="">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="">
+                         <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+                   
+                   
+                </div>
+            </div>
+
+            <!-- 3rd -->
+            
+                <div class=" footer-details">
+
+                    <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Opening</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="menu-points">
+                    <h5>Monday - Saturday</h5>
+                    <p>09AM - 09PM</p>
+                    <h5>Sunday</h5>
+                    <p>10AM - 08PM</p>
+                </div>
+            </div>
+
+            <!-- 4th -->
+
+            <div class=" footer-details">
+                <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Newsletter</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="menu-points">
+                    <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+
+                    <div class="input">
+                        <input type="text" placeholder="Your email">
+                        <button>Sign Up</button>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
