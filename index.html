@@ -4,15 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant Navbar</title>
+    <title>Royal Feast</title>
 
-    <link rel="stylesheet" href="style.css">
-
+   <link rel="stylesheet" href="./css/style.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
-    <nav class="restro-nav">
+    <nav class="restro-nav"  data-aos="fade-down" data-aos-duration="2000">
 
         <!-- Logo -->
         <div class="restro-name">
@@ -22,17 +22,17 @@
 
         <!-- Menu -->
         <ul class="list" id="menu">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Service</a></li>
-            <li><a href="#">Menu</a></li>
-            <li><a href="#">Booking</a></li>
-            <li><a href="#">Team</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="team.html">Team</a></li>
         </ul>
 
         <!-- Right Side -->
         <div class="book-table">
-            <button class="book-btn">Book A Table</button>
+            <button class="book-btn"><a href="booking.html">Book A Table</a></button>
 
             <button class="menu-btn" onclick="toggleMenu()">
                 <i class="fa-solid fa-bars"></i>
@@ -46,7 +46,7 @@
     <section class="hero-section">
 
         <div class="bg-image">
-            <div class="hero-1">
+            <div class="hero-1" data-aos="fade-right" data-aos-duration="2000">
                 <div class="hero-content">
                     <h1>Enjoy Our Delicious Meal</h1>
 
@@ -60,7 +60,7 @@
             </div>
 
             <div class="hero-2">
-                <div class="hero-image">
+                <div class="hero-image" data-aos="zoom-in"  data-aos-duration="2000">
                     <img src="./imags/hero-veg.png" alt="">
                 </div>
             </div>
@@ -71,13 +71,13 @@
 
     <!-- benifits -->
 
-    <div class="heading">
+    <div class="heading" data-aos="fade-up">
         <h2><span>R</span>estaurant Benefit</h2>
     </div>
 
     <div class="restro-benefit">
         <!-- 1st -->
-        <div class="benefit-card">
+        <div class="benefit-card" data-aos="fade-up">
             <div class="benefit-icon">
                 <i class="fa-solid fa-user-tie"></i>
             </div>
@@ -88,7 +88,7 @@
         </div>
 
         <!-- 2nd -->
-        <div class="benefit-card">
+        <div class="benefit-card" data-aos="fade-up">
 
             <div class="benefit-icon">
                 <i class="fa-solid fa-utensils"></i>
@@ -101,7 +101,7 @@
         </div>
 
         <!-- 3rd -->
-        <div class="benefit-card">
+        <div class="benefit-card" data-aos="fade-up">
 
             <div class="benefit-icon">
                 <i class="fa-solid fa-cart-plus"></i>
@@ -114,7 +114,7 @@
         </div>
 
         <!-- 4th -->
-        <div class="benefit-card">
+        <div class="benefit-card" data-aos="fade-up">
 
             <div class="benefit-icon">
                 <i class="fa-solid fa-headset"></i>
@@ -130,7 +130,7 @@
     <!-- about us -->
 
     <section class="about">
-        <div class="about-heading">
+        <div class="about-heading" data-aos="fade-up">
             <h2><span>A</span>bout Us</h2>
         </div>
 
@@ -143,7 +143,7 @@
 
             </div>
 
-            <div class="sec-2">
+            <div class="sec-2" data-aos="fade-left">
                 <div>
                     <h1>Welcome to
                         <i class="fa-solid fa-utensils"></i>
@@ -198,7 +198,7 @@
 
     <!-- menu section -->
 
-    <section class="menu">
+    <section class="menu" data-aos="fade-up">
 
         <div class="menu-heading">
 
@@ -260,7 +260,7 @@
         <div class="menu-data">
 
             <!-- 1 -->
-            <div class="main-food">
+            <div class="main-food" data-aos="fade-right">
 
                 <img src="./imags/menu-data-1.jpg" alt="Paneer Momose">
 
@@ -281,7 +281,7 @@
 
             <!-- 2 -->
 
-            <div class="main-food">
+            <div class="main-food" data-aos="fade-right">
 
                 <img src="./imags/menu-data-2.jpg" alt="Fried Eggs">
 
@@ -301,7 +301,7 @@
             </div>
 
             <!-- 3 -->
-            <div class="main-food">
+            <div class="main-food" data-aos="fade-right">
 
                 <img src="./imags/menu-data-3.jpg" alt="Coffee">
 
@@ -321,7 +321,7 @@
             </div>
 
             <!-- 4 -->
-            <div class="main-food">
+            <div class="main-food" data-aos="fade-right">
 
                 <img src="./imags/menu-data-4.jpg" alt="Fruit Plate">
 
@@ -341,7 +341,7 @@
             </div>
 
             <!-- 5 -->
-            <div class="main-food">
+            <div class="main-food" data-aos="fade-right">
 
                 <img src="./imags/menu-data-5.jpg" alt="Sandwich">
 
@@ -361,7 +361,7 @@
             </div>
 
             <!-- 6 -->
-            <div class="main-food">
+            <div class="main-food" data-aos="fade-right">
 
                 <img src="./imags/menu-data-6.jpg" alt="Milk">
 
@@ -387,11 +387,11 @@
 
     <section class="Reservation">
 
-        <div class="booking-img">
+        <div class="booking-img" data-aos="flip-left">
             <img src="./imags/reservation-img.png" alt="">
         </div>
 
-        <div class="reservation-form">
+        <div class="reservation-form" data-aos="flip-right">
 
             <div class="reservation-title">
                 <div class="heading-line">
@@ -427,6 +427,7 @@
     <!-- TEAM SECTION -->
 
     <section id="Team">
+        <div  data-aos="fade-up">
         <div class="team-title">
             <div class="team-line"></div>
             <h5>Team Members</h5>
@@ -434,10 +435,11 @@
         </div>
 
         <h1>Our Master Chefs</h1>
+        </div>
 
         <div class="team-main">
 
-            <div class="Chefs-details">
+            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-1.jpg" alt="Chef 1">
                 </div>
@@ -454,7 +456,7 @@
                 </div>
             </div>
 
-            <div class="Chefs-details">
+            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-2.jpg" alt="Chef 2">
                 </div>
@@ -471,7 +473,7 @@
                 </div>
             </div>
 
-            <div class="Chefs-details">
+            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-3.jpg" alt="Chef 3">
                 </div>
@@ -488,7 +490,7 @@
                 </div>
             </div>
 
-            <div class="Chefs-details">
+            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-4.jpg" alt="Chef 4">
                 </div>
@@ -510,7 +512,7 @@
 
     <!-- footer -->
 
-    <footer id="main-footer">
+    <footer id="main-footer" data-aos="fade-up" data-aos-duration="2000">
         <div class="footer-info">
 
             <!-- 1st   -->
@@ -642,7 +644,8 @@
         </div>
 
     </footer>
-
+    
+     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="script.js"></script>
 
 </body>

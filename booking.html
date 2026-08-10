@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Feast</title>
+
+   <link rel="stylesheet" href="./css/booking.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <nav class="restro-nav"  data-aos="fade-down" data-aos-duration="2000">
+
+        <!-- Logo -->
+        <div class="restro-name">
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Restaurant</h3>
+        </div>
+
+        <!-- Menu -->
+        <ul class="list" id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="team.html">Team</a></li>
+        </ul>
+
+        <!-- Right Side -->
+        <div class="book-table">
+            <button class="book-btn">Book A Table</button>
+
+            <button class="menu-btn" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </nav>
+
+
+     <!-- hero section -->
+
+     <section class="booking-hero-section" data-aos="fade-down" data-aos-duration="2000">
+
+    <div class="booking-bg-image">
+        <div class="booking-hero-heading">
+            <h4>Booking Us</h4>
+        </div>
+    </div>
+
+</section>
+
+ <!-- Reservation section -->
+
+    <section class="Reservation">
+
+        <div class="booking-img" data-aos="flip-left">
+            <img src="./imags/reservation-img.png" alt="">
+        </div>
+
+        <div class="reservation-form" data-aos="flip-right">
+
+            <div class="reservation-title">
+                <div class="heading-line">
+                    <h5>Reservation</h5>
+                    <span></span>
+                </div>
+
+                <h2>Book A Table Online</h2>
+            </div>
+
+            <form>
+
+                <div class="input-box">
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                </div>
+
+                <div class="input-box">
+                    <input type="date">
+                    <input type="number" placeholder="Peoples Number">
+                </div>
+
+                <textarea placeholder="Special Request"></textarea>
+
+                <button type="submit">BOOK NOW</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+<!-- footer -->
+
+      <footer id="main-footer" data-aos="fade-up" data-aos-duration="2000">
+        <div class="footer-info">
+
+            <!-- 1st   -->
+            <div class=" footer-details">
+                <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Company</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="menu-points">
+                    <a href="">About US</a>
+                    <a href="">Contact Us</a>
+                    <a href="">Reservation</a>
+                    <a href="">Menu</a>
+                    <a href="">Benefites</a>
+                </div>
+            </div>
+
+            <!-- 2nd -->
+            <div class=" footer-details">
+
+                <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Contact</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="personal-info">
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Bus Stand Chomu, (Jaipur)
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        +91 7014529419
+
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i>
+                        priyasain502@gmail.com
+
+                    </p>
+
+                    <div class="footer-icons">
+                        <a href="">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <!-- 3rd -->
+
+            <div class=" footer-details">
+
+                <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Opening</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="menu-points">
+                    <h5>Monday - Saturday</h5>
+                    <p>09AM - 09PM</p>
+                    <h5>Sunday</h5>
+                    <p>10AM - 08PM</p>
+                </div>
+            </div>
+
+            <!-- 4th -->
+
+            <div class=" footer-details">
+                <div class="footer-title">
+                    <div class="footer-line"></div>
+                    <h4>Newsletter</h4>
+                    <div class="footer-line"></div>
+                </div>
+
+                <div class="menu-points">
+                    <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+
+                    <div class="input">
+                        <input type="text" placeholder="Your email">
+                        <button>Sign Up</button>
+
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+        <div class="container">
+
+            <div class="copyright">
+                ©
+                <a href="">Restaurant</a>
+
+                <p>All Right Reserved.</p>
+                <p>Designed By</p>
+
+                <a href="">Priya Sain</a>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="">Home</a>
+                <a href="">Cookies</a>
+                <a href="">Help</a>
+                <a href="">FQAs</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    
+       <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+        <script src="script.js"></script>
+</body>
+</html>

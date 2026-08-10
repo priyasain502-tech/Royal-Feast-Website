@@ -20,7 +20,9 @@ body{
     align-items: center;
     padding: 8px 25px;
     background: #0F172B;
-    position: relative;
+    /* position: relative; */
+    position: fixed;
+    z-index: 20000;
 }
 
 
@@ -197,7 +199,7 @@ body{
     width: 100%;
     min-height: 700px;
     /* height: 570px; */
-    background-image: url(./imags/bg-img.png);
+    background-image: url(/imags/bg-img.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -1742,6 +1744,7 @@ textarea {
 /* HOVER EFFECT */
 
 .Chefs-details {
+    height: 425px;
     position: relative;
     overflow: hidden;
     transition: transform .4s ease, box-shadow .4s ease;
@@ -1968,10 +1971,6 @@ textarea {
 
 /* footer */
 
-
-/* =========================
-   FOOTER
-========================= */
 
 #main-footer {
     width: 100%;
