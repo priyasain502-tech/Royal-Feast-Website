@@ -86,6 +86,12 @@
     margin-left: 30px;
 }
 
+.book-btn a{
+    text-decoration: none;
+    color: white;
+    
+}
+
 .book-btn {
     padding: 13px 24px;
     border: none;

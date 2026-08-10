@@ -101,6 +101,12 @@ body {
     transition: .3s;
 }
 
+.book-btn a{
+    text-decoration: none;
+    color: white;
+    
+}
+
 .book-btn:hover {
     background: #e38d0f;
 }
