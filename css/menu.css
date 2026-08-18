@@ -5,10 +5,16 @@
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
+html,
 body {
-     background: #f5f5f5;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
 
-
+body {
+    background: #f5f5f5;
 }
 
 .restro-nav {
@@ -120,82 +126,106 @@ body {
     cursor: pointer;
 }
 
-/* ======================
-      Responsive
-====================== */
 
-@media(max-width:992px) {
+/* ==========================
+   NAVBAR RESPONSIVE
+========================== */
+
+@media (max-width: 992px) {
+
+    .restro-nav {
+        padding: 12px 20px;
+    }
 
     .menu-btn {
         display: block;
     }
 
-    .list {
-        transition: all 2s ease;
-        transform: translateX(-800px);
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: #0F172B;
-        flex-direction: column;
-        text-align: left;
-        gap: 25px;
-        padding: 25px 40px;
-
-    }
-
-    .list.show {
-
-        transform: translateX(0px);
-
-
-    }
-
-}
-
-@media(max-width:768px) {
-
-    .restro-nav {
-        padding: 18px 20px;
-    }
-
-    .restro-name h3 {
-        font-size: 28px;
-    }
-
-    .restro-name i {
-        font-size: 30px;
+    .book-table {
+        margin-left: 0;
     }
 
     .book-btn {
         display: none;
     }
 
+    .list {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 18px;
+        padding: 25px 20px;
+
+        background: #0F172B;
+
+        transform: translateY(-150%);
+        transition: transform 0.4s ease;
+
+        z-index: 9999;
+    }
+
+    .list.show {
+        transform: translateY(0);
+    }
 }
 
-@media(max-width:480px) {
+
+@media (max-width: 600px) {
+
+    .restro-nav {
+        width: 100%;
+        padding: 12px 16px;
+    }
+
+    .restro-name {
+        gap: 6px;
+    }
 
     .restro-name h3 {
         font-size: 24px;
     }
 
     .restro-name i {
-        font-size: 26px;
+        font-size: 25px;
     }
 
     .menu-btn {
-        font-size: 24px;
+        font-size: 28px;
     }
-
 }
 
+
+@media (max-width: 400px) {
+
+    .restro-nav {
+        padding: 11px 14px;
+    }
+
+    .restro-name h3 {
+        font-size: 21px;
+    }
+
+    .restro-name i {
+        font-size: 22px;
+    }
+
+    .menu-btn {
+        font-size: 26px;
+    }
+}
 
 
 /* hero section */
 
 .menu-hero-section {
     width: 100%;
+    padding-top: 50px;
 }
 
 .menu-bg-image {
@@ -221,69 +251,106 @@ body {
     text-align: center;
 }
 
+
 .menu-hero-heading h4 {
     margin: 0;
-
     color: #ffffff;
     font-size: 60px;
     font-weight: 700;
     line-height: 1.2;
+    max-width: 100%;
+    overflow-wrap: break-word;
 }
 
 
-/* =========================
-   TABLET
-========================= */
+
+/* ==========================
+   HERO RESPONSIVE
+========================== */
 
 @media (max-width: 992px) {
 
+    .menu-hero-section {
+        padding-top: 50px;
+    }
+
     .menu-bg-image {
-        width: 90%;
+        width: 92%;
         min-height: 380px;
-        padding: 50px 20px;
+        padding: 50px 25px;
     }
 
     .menu-hero-heading h4 {
         font-size: 48px;
+        line-height: 1.2;
     }
 }
 
-
-/* =========================
-   MOBILE
-========================= */
 
 @media (max-width: 768px) {
 
+    .menu-hero-section {
+        padding-top: 50px;
+    }
+
     .menu-bg-image {
-        width: 92%;
-        min-height: 320px;
-        padding: 45px 20px;
+        width: 94%;
+        min-height: 340px;
+        padding: 40px 20px;
+    }
+
+    .menu-hero-heading {
+        width: 100%;
     }
 
     .menu-hero-heading h4 {
-        font-size: 40px;
+        font-size: 38px;
+        line-height: 1.2;
+        word-break: normal;
     }
 }
 
-
-/* =========================
-   SMALL MOBILE
-========================= */
 
 @media (max-width: 600px) {
 
+    .menu-hero-section {
+        padding-top: 50px;
+    }
+
     .menu-bg-image {
-        width: 95%;
+        width: 96%;
         min-height: 300px;
-        padding: 40px 15px;
+        padding: 35px 15px;
+    }
+
+    .menu-hero-heading {
+        width: 100%;
     }
 
     .menu-hero-heading h4 {
-        font-size: 34px;
+        font-size: 30px;
+        line-height: 1.25;
     }
 }
 
+
+@media (max-width: 400px) {
+
+    .menu-hero-section {
+        padding-top: 50px;
+    }
+
+    .menu-bg-image {
+        width: 100%;
+        min-height: 280px;
+        padding: 30px 12px;
+    }
+
+    .menu-hero-heading h4 {
+        font-size: 27px;
+        line-height: 1.25;
+    }
+}
 
 
 /* =========================
