@@ -166,7 +166,7 @@ const menuData = [
     },
 
     {
-        image: "./imags/menu-cards-img/card-12.jpg",
+        image: "./imags/menu-cards-img/card-12.avif",
         category: "lunch",
         name: "Veg Noodles",
         description: "Delicious noodles tossed with fresh vegetables.",
@@ -176,7 +176,7 @@ const menuData = [
     },
 
     {
-        image: "./imags/menu-cards-img/card-11.jpg",
+        image: "./imags/menu-cards-img/card-11.avif",
         category: "lunch",
         name: "Veg Burger",
         description: "Fresh vegetable burger with cheese and crispy patty.",
@@ -488,7 +488,7 @@ const menuPageData = [
     },
 
     {
-        image: "./imags/menu-cards-img/card-11.jpg",
+        image: "./imags/menu-cards-img/card-11.avif",
         category: "Fast Food",
         name: "Veg Burger",
         description: "Fresh vegetable burger with cheese and crispy patty.",
@@ -497,7 +497,7 @@ const menuPageData = [
     },
 
     {
-        image: "./imags/menu-cards-img/card-12.jpg",
+        image: "./imags/menu-cards-img/card-12.avif",
         category: "Fast Food",
         name: "Hakka Noodles",
         description: "Hot and spicy hakka noodles prepared with fresh vegetables.",
@@ -549,6 +549,7 @@ function displayMenuCards(data) {
                         <span>★</span>
                         <span>★</span>
                         <span>★</span>
+                        <span>{4.5}</span>
 
                     </div>
 
@@ -631,11 +632,8 @@ if (reservationForm) {
         // WHATSAPP NUMBER
         // ==========================
 
-        const whatsappNumber =
-            "917014529419";
-
-
-
+        const whatsappNumber = "917014529419";
+            
         // ==========================
         // WHATSAPP MESSAGE
         // ==========================
@@ -659,8 +657,6 @@ if (reservationForm) {
 Please confirm this reservation.
 
         `;
-
-
 
         // ==========================
         // WHATSAPP URL
