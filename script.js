@@ -403,7 +403,7 @@ const menuPageData = [
         name: "Paneer Momos",
         description: "Fresh paneer stuffed momos served with spicy red chutney.",
         price: 60,
-        aos: "fade-right"
+        aos: "fade-up"
     },
 
     {
@@ -412,7 +412,7 @@ const menuPageData = [
         name: "Veg Masala Maggi",
         description: "Hot and spicy veg masala Maggi prepared with fresh vegetables.",
         price: 50,
-        aos: "fade-right"
+        aos: "fade-up"
     },
 
     {
@@ -421,7 +421,7 @@ const menuPageData = [
         name: "Paneer Pizza",
         description: "Delicious paneer pizza topped with cheese and fresh vegetables.",
         price: 140,
-        aos: "fade-right"
+        aos: "fade-up"
     },
 
     {
@@ -430,7 +430,7 @@ const menuPageData = [
         name: "Chocolate Cake",
         description: "Soft and delicious chocolate cake with rich chocolate flavor.",
         price: 250,
-        aos: "fade-right"
+        aos: "fade-up"
     },
 
     {
@@ -475,7 +475,7 @@ const menuPageData = [
         name: "Paneer Tikka",
         description: "Delicious grilled paneer tikka with fresh vegetables.",
         price: 160,
-        aos: "fade-left"
+        aos: "fade-up"
     },
 
     {
@@ -484,7 +484,7 @@ const menuPageData = [
         name: "Pancake",
         description: "Soft and delicious pancakes served with fresh toppings.",
         price: 90,
-        aos: "fade-left"
+        aos: "fade-up"
     },
 
     {
@@ -493,7 +493,7 @@ const menuPageData = [
         name: "Veg Burger",
         description: "Fresh vegetable burger with cheese and crispy patty.",
         price: 120,
-        aos: "fade-left"
+        aos: "fade-up"
     },
 
     {
@@ -502,7 +502,7 @@ const menuPageData = [
         name: "Hakka Noodles",
         description: "Hot and spicy hakka noodles prepared with fresh vegetables.",
         price: 110,
-        aos: "fade-left"
+        aos: "fade-up"
     }
 
 ];
