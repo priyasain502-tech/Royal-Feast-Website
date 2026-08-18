@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Royal Feast</title>
 
-   <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style.css">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
-    <nav class="restro-nav"  data-aos="fade-down" data-aos-duration="2000">
+    <nav class="restro-nav" data-aos="fade-down" data-aos-duration="2000">
 
         <!-- Logo -->
         <div class="restro-name">
@@ -60,7 +60,7 @@
             </div>
 
             <div class="hero-2">
-                <div class="hero-image" data-aos="zoom-in"  data-aos-duration="2000">
+                <div class="hero-image" data-aos="zoom-in" data-aos-duration="2000">
                     <img src="./imags/hero-veg.png" alt="">
                 </div>
             </div>
@@ -166,7 +166,7 @@
                     <div class="about-experince">
                         <div class="line"></div>
 
-                        <h2>4</h2>
+                        <h2 id="sp1">0</h2>
 
                         <span>
                             <small>years of</small>
@@ -177,7 +177,7 @@
                     <div class="about-experince">
                         <div class="line"></div>
 
-                        <h2>18</h2>
+                        <h2 id="sp2">0</h2>
 
                         <span>
                             <small>popular</small>
@@ -196,192 +196,75 @@
     </section>
 
 
-    <!-- menu section -->
+ <!-- ==========================
+     MENU SECTION
+========================== -->
 
-    <section class="menu" data-aos="fade-up">
 
-        <div class="menu-heading">
+<section class="menu">
 
-            <div class="food-title">
-                <span class="food-line"></span>
-                <h4>Food Menu</h4>
-                <span class="food-line"></span>
-            </div>
+    <div class="menu-heading">
 
-            <h2>Most Popular Items</h2>
-
+        <div class="food-title">
+            <span class="food-line"></span>
+            <h4>Food Menu</h4>
+            <span class="food-line"></span>
         </div>
 
-        <div class="menu-tabs">
+        <h2>Most Popular Items</h2>
 
-            <div class="menu-item active">
+    </div>
 
-                <i class="fa-solid fa-mug-saucer"></i>
 
-                <div class="menu-text">
-                    <small>Popular</small>
-                    <h3>Breakfast</h3>
-                </div>
+    <div class="menu-tabs">
 
-            </div>
+        <div class="menu-item active" data-category="breakfast">
 
-            <div class="menu-item">
+            <i class="fa-solid fa-mug-saucer"></i>
 
-                <i class="fa-solid fa-burger"></i>
-
-                <div class="menu-text">
-                    <small>Special</small>
-                    <h3>Lunch</h3>
-
-                </div>
-
-            </div>
-
-            <div class="menu-item">
-
-                <i class="fa-solid fa-utensils"></i>
-
-                <div class="menu-text">
-                    <small>Lovely</small>
-                    <h3>Dinner</h3>
-
-                </div>
-
+            <div class="menu-text">
+                <small>Popular</small>
+                <h3>Breakfast</h3>
             </div>
 
         </div>
 
-    </section>
 
+        <div class="menu-item" data-category="lunch">
 
+            <i class="fa-solid fa-burger"></i>
 
-    <!-- Menu Data -->
-    <section>
-        <div class="menu-data">
-
-            <!-- 1 -->
-            <div class="main-food" data-aos="fade-right">
-
-                <img src="./imags/menu-data-1.jpg" alt="Paneer Momose">
-
-                <div class="food-content">
-
-                    <div class="food-head">
-                        <h4>Paneer Momose</h4>
-                        <h3>₹50</h3>
-                    </div>
-
-                    <hr>
-
-                    <p>Lorem ipsum dolor sit amet con</p>
-
-                </div>
-
-            </div>
-
-            <!-- 2 -->
-
-            <div class="main-food" data-aos="fade-right">
-
-                <img src="./imags/menu-data-2.jpg" alt="Fried Eggs">
-
-                <div class="food-content">
-
-                    <div class="food-head">
-                        <h4>Fried Eggs</h4>
-                        <h3>₹100</h3>
-                    </div>
-
-                    <hr>
-
-                    <p>Lorem ipsum dolor sit amet con</p>
-
-                </div>
-
-            </div>
-
-            <!-- 3 -->
-            <div class="main-food" data-aos="fade-right">
-
-                <img src="./imags/menu-data-3.jpg" alt="Coffee">
-
-                <div class="food-content">
-
-                    <div class="food-head">
-                        <h4>Coffee</h4>
-                        <h3>₹60</h3>
-                    </div>
-
-                    <hr>
-
-                    <p>Lorem ipsum dolor sit amet con</p>
-
-                </div>
-
-            </div>
-
-            <!-- 4 -->
-            <div class="main-food" data-aos="fade-right">
-
-                <img src="./imags/menu-data-4.jpg" alt="Fruit Plate">
-
-                <div class="food-content">
-
-                    <div class="food-head">
-                        <h4>Fruit Plate</h4>
-                        <h3>₹100</h3>
-                    </div>
-
-                    <hr>
-
-                    <p>Lorem ipsum dolor sit amet con</p>
-
-                </div>
-
-            </div>
-
-            <!-- 5 -->
-            <div class="main-food" data-aos="fade-right">
-
-                <img src="./imags/menu-data-5.jpg" alt="Sandwich">
-
-                <div class="food-content">
-
-                    <div class="food-head">
-                        <h4>Sandwich</h4>
-                        <h3>₹80</h3>
-                    </div>
-
-                    <hr>
-
-                    <p>Lorem ipsum dolor sit amet con</p>
-
-                </div>
-
-            </div>
-
-            <!-- 6 -->
-            <div class="main-food" data-aos="fade-right">
-
-                <img src="./imags/menu-data-6.jpg" alt="Milk">
-
-                <div class="food-content">
-
-                    <div class="food-head">
-                        <h4>Milk</h4>
-                        <h3>₹50</h3>
-                    </div>
-
-                    <hr>
-
-                    <p>Lorem ipsum dolor sit amet con</p>
-
-                </div>
-
+            <div class="menu-text">
+                <small>Special</small>
+                <h3>Lunch</h3>
             </div>
 
         </div>
-    </section>
+
+
+        <div class="menu-item" data-category="dinner">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            <div class="menu-text">
+                <small>Lovely</small>
+                <h3>Dinner</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MENU DATA -->
+
+<section>
+
+    <div class="menu-data" id="menuData"></div>
+
+</section>
 
     <!-- Reservation section -->
 
@@ -402,19 +285,21 @@
                 <h2>Book A Table Online</h2>
             </div>
 
-            <form>
+            <form id="reservationForm">
 
                 <div class="input-box">
-                    <input type="text" placeholder="Your Name">
-                    <input type="email" placeholder="Your Email">
+                    <input type="text" id="name" placeholder="Your Name" required>
+
+                    <input type="email" id="email" placeholder="Your Email" required>
                 </div>
 
                 <div class="input-box">
-                    <input type="date">
-                    <input type="number" placeholder="Peoples Number">
+                    <input type="date" id="date" required>
+
+                    <input type="number" id="people" placeholder="People Number" min="1" required>
                 </div>
 
-                <textarea placeholder="Special Request"></textarea>
+                <textarea id="request" placeholder="Special Request"></textarea>
 
                 <button type="submit">BOOK NOW</button>
 
@@ -427,19 +312,19 @@
     <!-- TEAM SECTION -->
 
     <section id="Team">
-        <div  data-aos="fade-up">
-        <div class="team-title">
-            <div class="team-line"></div>
-            <h5>Team Members</h5>
-            <div class="team-line"></div>
-        </div>
+        <div data-aos="fade-up">
+            <div class="team-title">
+                <div class="team-line"></div>
+                <h5>Team Members</h5>
+                <div class="team-line"></div>
+            </div>
 
-        <h1>Our Master Chefs</h1>
+            <h1>Our Master Chefs</h1>
         </div>
 
         <div class="team-main">
 
-            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
+            <div class="Chefs-details" data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-1.jpg" alt="Chef 1">
                 </div>
@@ -456,7 +341,7 @@
                 </div>
             </div>
 
-            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
+            <div class="Chefs-details" data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-2.jpg" alt="Chef 2">
                 </div>
@@ -473,7 +358,7 @@
                 </div>
             </div>
 
-            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
+            <div class="Chefs-details" data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-3.jpg" alt="Chef 3">
                 </div>
@@ -490,7 +375,7 @@
                 </div>
             </div>
 
-            <div class="Chefs-details"  data-aos="zoom-in" data-aos-duration="2000">
+            <div class="Chefs-details" data-aos="zoom-in" data-aos-duration="2000">
                 <div class="chef-img">
                     <img src="./imags/chef-4.jpg" alt="Chef 4">
                 </div>
@@ -644,8 +529,8 @@
         </div>
 
     </footer>
-    
-     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="script.js"></script>
 
 </body>

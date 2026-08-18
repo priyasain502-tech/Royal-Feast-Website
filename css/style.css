@@ -5,11 +5,6 @@
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
-/* 
-html,
-body{
-    overflow-x:hidden;
-} */
 
 /* Navbar */
 
@@ -342,6 +337,7 @@ body{
 
     .hero-content h1 {
         font-size: 32px;
+        padding-top: 45px;
     }
 
     .hero-content p {
@@ -2510,6 +2506,137 @@ textarea {
     .footer-icons a {
         width: 36px;
         height: 36px;
+    }
+
+}
+
+
+/* ==========================
+   RESPONSIVE FIX
+========================== */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.restro-nav {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+
+
+/* TABLET */
+@media (max-width: 992px) {
+
+    .book-btn {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .restro-nav {
+        width: 100%;
+        padding: 15px 20px;
+    }
+
+    .list {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #0f172b;
+        flex-direction: column;
+        padding: 15px 0;
+        gap: 0;
+    }
+
+    .list.show {
+        display: flex;
+    }
+
+    .list li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .list li a {
+        display: block;
+        padding: 12px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .bg-image {
+        width: 100%;
+        min-height: auto;
+        padding: 60px 20px 40px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero-1 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-2 {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .hero-image img {
+        width: 80%;
+        max-width: 350px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .restro-name h3 {
+        font-size: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        width: 90%;
     }
 
 }
