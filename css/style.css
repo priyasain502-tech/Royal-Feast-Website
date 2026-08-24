@@ -249,6 +249,12 @@
     border-radius: 5px;
 }
 
+.hero-butn a{
+    text-decoration: none;
+       color: #fff;
+
+}
+
 .hero-butn button:hover {
     background: #ed8e00;
 }
